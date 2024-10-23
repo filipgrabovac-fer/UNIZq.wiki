@@ -1,10 +1,10 @@
-#** eduChat
+#eduChat
 
 
-##** System Requirements
+##  System Requirements
 This section describes system requirements 
 
-### ** Functional requirements**
+###  Functional requirements**
 
 
 The system must allow for three user roles: User, Faculty Administrator, and App Administrator.
@@ -41,7 +41,7 @@ The system must allow users to report inappropriate content and notify the facul
 The system must integrate with API that uses LLM (Large Language Model) to generate an answer for the given question.
 
 
-###** Non-functional requirements
+###  Non-functional requirements
 
 
 The system shall be simple and intuitive by enabling users to easily create posts and answers.
