@@ -2,7 +2,7 @@
 
 
 ##  System Requirements
-This section describes system requirements 
+This section describes functional and non-functional system requirements of our app.
 
 ###  Functional requirements
 
