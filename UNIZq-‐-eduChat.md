@@ -4,7 +4,7 @@
 ##  System Requirements
 This section describes system requirements 
 
-###  Functional requirements**
+###  Functional requirements
 
 
 The system must allow for three user roles: User, Faculty Administrator, and App Administrator.
