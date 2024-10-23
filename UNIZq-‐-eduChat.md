@@ -44,9 +44,9 @@ The system must integrate with API that uses LLM (Large Language Model) to gener
 ###  Non-functional requirements
 
 
-The system shall be simple and intuitive by enabling users to easily create posts and answers.
-The system shall be easy to navigate by allowing them to search and filter posts.
-The system shall be customizable by enabling users to personalize their apply changing the app's theme.
+\The system shall be simple and intuitive by enabling users to easily create posts and answers.
+\The system shall be easy to navigate by allowing them to search and filter posts.
+\The system shall be customizable by enabling users to personalize their apply changing the app's theme.
 
 The system shall be scalable by supporting a large number of users including students, high schoolers, faculty administrators and app
 administrators.
