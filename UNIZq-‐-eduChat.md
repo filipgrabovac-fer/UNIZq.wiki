@@ -48,7 +48,8 @@ The system shall be simple and intuitive by enabling users to easily create post
 The system shall be easy to navigate by allowing them to search and filter posts.
 The system shall be customizable by enabling users to personalize their apply changing the app's theme.
 
-The system shall be scalable by supporting a large number of users including students, high schoolers, faculty administrators and app administrators.
+The system shall be scalable by supporting a large number of users including students, high schoolers, faculty administrators and app
+administrators.
 
 The system shall be secure by ensuring user authentication through email and password, with optional Google authentication.
 The system shall be integrated with OAuth2 for external authentication.
