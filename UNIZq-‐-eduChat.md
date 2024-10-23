@@ -7,8 +7,8 @@ This section describes functional and non-functional system requirements of our 
 ###  Functional requirements
 
 
-The system must allow for three user roles: User, Faculty Administrator, and App Administrator.
-\tThe system must allow users to create accounts using email, username, and password.
+The system must allow for three user roles: User, Faculty Administrator, and App Administrator.__
+The system must allow users to create accounts using email, username, and password.__
 The system must allow users to login/sign up with existing Google account.
 
 The system must enable users to post and respond to posts, which are divided into questions and tutoring (instructions) posts.
