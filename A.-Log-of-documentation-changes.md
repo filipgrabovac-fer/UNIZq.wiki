@@ -6,7 +6,8 @@
 | 0.4  | Git repository established                                       | Hrvoje Dudjak, Filip Grabovac   | 21.10.2024. |
 | 0.5  | Deployment                                                       | Filip Grabovac                  | 25.10.2024. |
 | 0.6  | Created design template                                          | Anamarija Sučić, Filip Grabovac | 30.10.2024. |
-| 0.7  | Defined functional and non-functional requirements               |                                 |             |
+| 0.7  | Defined functional and non-functional requirements               | Matija Ptičar, Anamarija Sučić  |
+|      |
 | 0.8  | System architecture elaboration                                  |                                 |             |
 | 0.9  | Implementation of basic functionalities                          |                                 |             |
 | 1.1  |                                                                  |                                 |             |
