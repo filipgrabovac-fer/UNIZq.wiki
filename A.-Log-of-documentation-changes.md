@@ -7,9 +7,9 @@
 | 0.5  | Defined functional and non-functional requirements                | Matija Ptičar, Anamarija Sučić, Filip Grabovac | 22.10.2024. |
 | 0.6  | Deployment                                                        | Filip Grabovac                                 | 25.10.2024. |
 | 0.7  | Created design template                                           | Anamarija Sučić, Filip Grabovac                | 30.10.2024. |
-| 0.8  | System architecture elaboration                                   |                                                |             |
-| 0.9  | Implementation of basic functionalities                           |                                                |             |
-| 1.1  |                                                                   |                                                |             |
-| 1.2  |                                                                   |                                                |             |
-| 1.3  | Submitting the fisrt part of a project with initial documentation |                                                | 15.11.2024. |
+| 0.8  | System architecture elaboration                                   |                                                | 3.11.2024.  |
+| 0.9  | Implementation of basic functionalities (login)                   |                                                | 17.11.2024. |
+| 1.1  | Submitting the first part of a project with initial documentation | Entire team                                    | 15.11.2024. |
+| 1.2  | Retrospective and plan adjustment                                 |                                                |             |
+| 1.3  | Defining test cases                                               |                                                |             |
 | 1.4  | Submitting the whole finished project                             |                                                | 24.01.2025. |
