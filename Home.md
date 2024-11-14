@@ -6,8 +6,10 @@
 
 # eduChat
 
-##### Team: <TG01.1>
+##### Team: TG01.1
 
 ##### UNIZq
 
-##### Teacher: Vlado Sruk
+##### Teacher: Vlado Sruk, Miljenko Krhen
+
+##### Team members: Anamarija Sučić, Hrvoje Dudjak, Matija Ptičar, Filip Grabovac, Matej Stupljanec, Nikola Klepac
