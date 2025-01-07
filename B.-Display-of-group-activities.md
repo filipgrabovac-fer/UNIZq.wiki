@@ -68,40 +68,98 @@
   > - backend task distribution
   >   > - We assigned tasks to ensure all necessary work on backend is effectively distributed.
 
+8. meeting
+
+- Date: January 5, 2025.
+- Attended: F. Grabovac, A. Sučić, M. Ptičar, N. Klepac, M. Stupljanec
+- Topics of the meeting:
+  > - finished project parts review
+  >   > We reviewed the finished parts of the project to ensure everything was completed effectively.
+  > - made todo list
+  >   > We assessed all remaining tasks to ensure clarity on what still needs to be accomplished.
+  > - backend task distribution
+  >   > - We assigned tasks to ensure all necessary work on backend is effectively distributed.
+
 ## 2. Work plan
 
 > Kanban display
 >
 > - Acronyms: Anamarija Sučić(AS), Matija Ptičar(MP), Nikola Klepac(NK), Filip Grabovac(FG), Hrvoje Dudjak(HD), Matej Stupljanec(MS)
 
-| Backlog                                | To Do                                          | In progress                                                   | In review | Done                                                       |
-| -------------------------------------- | :--------------------------------------------- | :------------------------------------------------------------ | :-------- | :--------------------------------------------------------- |
-|                                        | HD: BE create get events endpoint              |                                                               |           | FG: create custom input component, header and page layouts |
-|                                        | NK: BE create endpoint for selected faculties  |                                                               |           | FG: create events page                                     |
-|                                        |                                                |                                                               |           | FG: create login page                                      |
-|                                        |                                                | HD: BE OAuth2 and JWT                                         |           | HD: BE create endpoint for registration                    |
-|                                        |                                                | MS: BE create endpoint for adding selected faculty to profile |           | MS: BE create get user info                                |
-|                                        | MP: create search component                    |                                                               |           | MP: FE create custom button component                      |
-|                                        |                                                |                                                               |           | MP: FE create custom button component                      |
-|                                        |                                                |                                                               |           | AS: create login and register button                       |
-|                                        | AS: add search component with/without add post | AS: create post preview component                             |           | AS: create faculty subject component                       |
-| Create Faculty element                 |                                                |                                                               |           |                                                            |
-| Create subject element                 |                                                |                                                               |           |                                                            |
-| Create navigation component            |                                                |                                                               |           |                                                            |
-| Create post component                  |                                                |                                                               |           |                                                            |
-| Create outlined button component       |                                                |                                                               |           |                                                            |
-| Create homepage                        |                                                |                                                               |           |                                                            |
-| Connect homepage with BE               |                                                |                                                               |           |                                                            |
-| Create endpoint for all faculties      |                                                |                                                               |           |                                                            |
-| Create endpoint for all subjects       |                                                |                                                               |           |                                                            |
-| Create endpoint for login              |                                                |                                                               |           |                                                            |
-| Create endpoint for reporting posts    |                                                |                                                               |           |                                                            |
-| Create endpoint for deleting posts     |                                                |                                                               |           |                                                            |
-| Create endpoint for deleting subjects  |                                                |                                                               |           |                                                            |
-| Create endpoint for deleting faculties |                                                |                                                               |           |                                                            |
-| Create endpoint for blocking users     |                                                |                                                               |           |                                                            |
-| Create endpoint for creating years     |                                                |                                                               |           |                                                            |
-| Create endpoint for creating faculties |                                                |                                                               |           |                                                            |
+ANAMARIJA SUČIĆ
+
+| Backlog | To Do | In progress | In review | Done                                                     |
+| ------- | :---- | :---------- | :-------- | :------------------------------------------------------- |
+|         |       |             |           | AS: create login and register button                     |
+|         |       |             |           | AS: create faculty subject component                     |
+|         |       |             |           | AS: FE create post preview component                     |
+|         |       |             |           | AS: FE create users page                                 |
+|         |       |             |           | AS: FE create user row table component                   |
+|         |       |             |           | AS: FE create sidebar nav                                |
+|         |       |             |           | AS: FE create answer component                           |
+|         |       |             |           | AS: FE create add search component with/without add post |
+|         |       |             |           | AS: FE create profile page                               |
+|         |       |             |           |                                                          |
+|         |       |             |           |                                                          |
+
+FILIP GRABOVAC
+
+| Backlog | To Do | In progress | In review | Done                                                       |
+| ------- | :---- | :---------- | :-------- | :--------------------------------------------------------- |
+|         |       |             |           | FG: create custom input component, header and page layouts |
+|         |       |             |           | FG: create events page                                     |
+|         |       |             |           | FG: create login page                                      |
+|         |       |             |           | FG: FE create modal for adding events on google maps       |
+|         |       |             |           | FG: BE create endpoint for llm prompts                     |
+|         |       |             |           |                                                            |
+
+MATIJA PTIČAR
+
+| Backlog | To Do | In progress | In review | Done                                  |
+| ------- | :---- | :---------- | :-------- | :------------------------------------ |
+|         |       |             |           | MP: FE create custom button component |
+|         |       |             |           | MP: FE create register page           |
+|         |       |             |           | MP: FE create search component        |
+|         |       |             |           | MP: FE create new post modal          |
+|         |       |             |           | MP: FE create selected post header    |
+|         |       |             |           | MP: FE create select faculty modal    |
+|         |       |             |           |                                       |
+|         |       |             |           |                                       |
+
+HRVOJE DUDJAK
+
+| Backlog | To Do | In progress | In review | Done                                             |
+| ------- | :---- | :---------- | :-------- | :----------------------------------------------- |
+|         |       |             |           | HD: BE create endpoint for registration          |
+|         |       |             |           | HD: BE OAut2 and JWT                             |
+|         |       |             |           | HD: BE create endpoint for creating a new post   |
+|         |       |             |           | HD: BE create get events endpoint                |
+|         |       |             |           | HD: BE create enpoint for getting post responses |
+|         |       |             |           |                                                  |
+|         |       |             |           |                                                  |
+
+MATEJ STUPLJANEC
+
+| Backlog | To Do | In progress | In review | Done                                                          |
+| ------- | :---- | :---------- | :-------- | :------------------------------------------------------------ |
+|         |       |             |           | MS: BE refactor get user info endpoint                        |
+|         |       |             |           | MS: BE create enpoint for getting faculties and its data      |
+|         |       |             |           | MS: BE create endpoint for adding selected faculty to profile |
+|         |       |             |           | MS: BE create enpoint for all subjects                        |
+|         |       |             |           | MS: BE create get user info                                   |
+|         |       |             |           | MS: BE create enpoint for getting posts                       |
+|         |       |             |           | MS: BE create get faculties with admin permissions ednpoint   |
+|         |       |             |           | MS: BE refactor endpoint for getting post answers             |
+|         |       |             |           | MS: BE create endpoint for post details                       |
+|         |       |             |           |                                                               |
+|         |       |             |           |                                                               |
+
+NIKOLA KLEPAC
+
+| Backlog | To Do | In progress | In review | Done                                         |
+| ------- | :---- | :---------- | :-------- | :------------------------------------------- |
+|         |       |             |           | NK: BE create enpoint for selected faculties |
+|         |       |             |           |                                              |
 
 ## 3. Activity table
 
@@ -147,20 +205,75 @@ Contributions in activities in hours per group members by activity.
 
 ### 3.2. Development log
 
-| Frontend task                        | Backend task                         | Anamarija Sučić | Hrvoje Dudjak | Matija Ptičar | Filip Grabovac | Matej Stupljanec | Nikola Klepac |
-| :----------------------------------- | :----------------------------------- | :-------------- | :------------ | :------------ | :------------- | :--------------- | :------------ |
-|                                      | Database connection                  |                 | 1 hour        |               |                |                  |               |
-|                                      | Creation of login and register logic |                 | 2 hours       |               |                |                  |               |
-|                                      | Exceptions and exception handlers    |                 | 3 hours       |               |                |                  |               |
-|                                      | OAuth2 and JWT                       |                 | 16 hours      |               |                |                  |               |
-|                                      | Retrieving users by userId           |                 |               |               |                | 2 hours          |               |
-|                                      | Connecting faculties with the user    |                 |               |               |                | 3 hours          |               |
-| Page layouts, header, responsiveness |                                      |                 |               |               | 3 hours        |                  |               |
-| Custom input button                  |                                      |                 |               | 2 hours       |                |                  |               |
-| Post preview component               |                                      | 2 hours         |               |               |                |                  |               |
-| Faculty subject component            |                                      | 2 hours         |               |               |                |                  |               |
-|                                      | Bash script                          |                 |               |               | 10 hours       |                  |               |
-|                                      | JWT token                            |                 |               |               | 4 hours        |                  |               |
+| Task                      | Anamarija Sučić |
+| :------------------------ | :-------------- |
+| Post preview component    | 2 hours         |
+| Faculty subject component | 2 hours         |
+|                           |                 |
+|                           |                 |
+|                           |                 |
+|                           |                 |
+|                           |                 |
+|                           |                 |
+
+| Task                                 | Filip Grabovac |
+| :----------------------------------- | :------------- |
+| Page layouts, header, responsiveness | 3 hours        |
+| Bash script                          | 10 hours       |
+| JWT token                            | 4 hours        |
+|                                      |                |
+|                                      |                |
+|                                      |                |
+|                                      |                |
+|                                      |                |
+
+| Task                | Matija Ptičar |
+| :------------------ | :------------ |
+| Custom input button | 2 hours       |
+|                     |               |
+|                     |               |
+|                     |               |
+|                     |               |
+|                     |               |
+|                     |               |
+|                     |               |
+
+| Task                                 | Hrvoje Dudjak |
+| :----------------------------------- | :------------ |
+| Database connection                  | 1 hour        |
+| Creation of login and register logic | 2 hours       |
+| Exceptions and exception handlers    | 3 hours       |
+| OAuth2 and JWT                       | 16 hours      |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+|                                      |               |
+
+| Task                               | Matej Stupljanec |
+| :--------------------------------- | :--------------- |
+| Retrieving users by userId         | 2 hours          |
+| Connecting faculties with the user | 3 hours          |
+|                                    |                  |
+|                                    |                  |
+|                                    |                  |
+|                                    |                  |
+|                                    |                  |
+|                                    |                  |
+
+| Task | Nikola Klepac |
+| :--- | :------------ |
+|      |               |
+|      |               |
+|      |               |
+|      |               |
+|      |               |
+|      |               |
+|      |               |
+|      |               |
 
 ## 4. Change overview diagram
 
