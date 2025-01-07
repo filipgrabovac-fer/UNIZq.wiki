@@ -90,8 +90,8 @@ ANAMARIJA SUČIĆ
 
 | Backlog | To Do | In progress | In review | Done                                                     |
 | ------- | :---- | :---------- | :-------- | :------------------------------------------------------- |
-|         |       |             |           | AS: create login and register button                     |
-|         |       |             |           | AS: create faculty subject component                     |
+|         |       |             |           | AS: FE create login and register button                  |
+|         |       |             |           | AS: FE create faculty subject component                  |
 |         |       |             |           | AS: FE create post preview component                     |
 |         |       |             |           | AS: FE create users page                                 |
 |         |       |             |           | AS: FE create user row table component                   |
@@ -99,8 +99,6 @@ ANAMARIJA SUČIĆ
 |         |       |             |           | AS: FE create answer component                           |
 |         |       |             |           | AS: FE create add search component with/without add post |
 |         |       |             |           | AS: FE create profile page                               |
-|         |       |             |           |                                                          |
-|         |       |             |           |                                                          |
 
 FILIP GRABOVAC
 
@@ -111,7 +109,6 @@ FILIP GRABOVAC
 |         |       |             |           | FG: create login page                                      |
 |         |       |             |           | FG: FE create modal for adding events on google maps       |
 |         |       |             |           | FG: BE create endpoint for llm prompts                     |
-|         |       |             |           |                                                            |
 
 MATIJA PTIČAR
 
@@ -123,8 +120,6 @@ MATIJA PTIČAR
 |         |       |             |           | MP: FE create new post modal          |
 |         |       |             |           | MP: FE create selected post header    |
 |         |       |             |           | MP: FE create select faculty modal    |
-|         |       |             |           |                                       |
-|         |       |             |           |                                       |
 
 HRVOJE DUDJAK
 
@@ -135,8 +130,6 @@ HRVOJE DUDJAK
 |         |       |             |           | HD: BE create endpoint for creating a new post   |
 |         |       |             |           | HD: BE create get events endpoint                |
 |         |       |             |           | HD: BE create enpoint for getting post responses |
-|         |       |             |           |                                                  |
-|         |       |             |           |                                                  |
 
 MATEJ STUPLJANEC
 
@@ -151,15 +144,12 @@ MATEJ STUPLJANEC
 |         |       |             |           | MS: BE create get faculties with admin permissions ednpoint   |
 |         |       |             |           | MS: BE refactor endpoint for getting post answers             |
 |         |       |             |           | MS: BE create endpoint for post details                       |
-|         |       |             |           |                                                               |
-|         |       |             |           |                                                               |
 
 NIKOLA KLEPAC
 
 | Backlog | To Do | In progress | In review | Done                                         |
 | ------- | :---- | :---------- | :-------- | :------------------------------------------- |
 |         |       |             |           | NK: BE create enpoint for selected faculties |
-|         |       |             |           |                                              |
 
 ## 3. Activity table
 
@@ -205,16 +195,17 @@ Contributions in activities in hours per group members by activity.
 
 ### 3.2. Development log
 
-| Task                      | Anamarija Sučić |
-| :------------------------ | :-------------- |
-| Post preview component    | 2 hours         |
-| Faculty subject component | 2 hours         |
-|                           |                 |
-|                           |                 |
-|                           |                 |
-|                           |                 |
-|                           |                 |
-|                           |                 |
+| Task                                       | Anamarija Sučić |
+| :----------------------------------------- | :-------------- |
+| Post preview component                     | 2 hours         |
+| Faculty subject component                  | 2 hours         |
+| Login and register button                  | 1 hour          |
+| Users page                                 | 3 hours         |
+| User row table component                   | 1 hour          |
+| Sidebar nav                                | 3 hours         |
+| Answer component                           | 1 hour          |
+| Add search component with/without add post | 3 hours         |
+| Profile page                               | 6 hours         |
 
 | Task                                 | Filip Grabovac |
 | :----------------------------------- | :------------- |
@@ -227,16 +218,15 @@ Contributions in activities in hours per group members by activity.
 |                                      |                |
 |                                      |                |
 
-| Task                | Matija Ptičar |
-| :------------------ | :------------ |
-| Custom input button | 2 hours       |
-|                     |               |
-|                     |               |
-|                     |               |
-|                     |               |
-|                     |               |
-|                     |               |
-|                     |               |
+| Task                    | Matija Ptičar |
+| :---------------------- | :------------ |
+| Custom input button     | 2 hours       |
+| Custom button component | 2 hours       |
+| Register page           | 1 hour        |
+| Search component        | 1 hour        |
+| New post modal          | 1 hour        |
+| Selected post header    | 1 hour        |
+| Select faculty modal    | 2 hour        |
 
 | Task                                 | Hrvoje Dudjak |
 | :----------------------------------- | :------------ |
@@ -284,6 +274,27 @@ na stavku Contributors.
 
 ## 5. Key challenges and solutions
 
-- Zaključno
-- Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-- Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+### 5.1. Key Challenges
+
+Delays in Development:
+During planning and implementation, we encountered delays due to underestimating the complexity of certain features. This led to overlapping development and testing phases, creating additional pressure on the team.
+
+Technical Issues:
+Problems arose with integrating external APIs, resulting in incompatibility with the existing infrastructure. Additionally, some parts of the code were not optimized, leading to reduced website performance during testing.
+
+Team Communication:
+Insufficient communication between the front-end and back-end teams resulted in mismatches between implemented functionalities and visual elements.
+
+### 5.2. Solutions and Lessons Learned
+
+Planning and Prioritization:
+A detailed project plan with clearly defined priorities and realistic timelines for each phase was developed. Weekly progress reviews were introduced to identify and quickly resolve obstacles.
+
+Technical Optimization:
+To address API integration issues, additional research into compatibility was conducted, and alternative approaches were implemented. Code refactoring and performance optimization ensured the website’s speed and system stability.
+
+Improving Communication:
+Regular meetings between teams were introduced to preemptively identify and align on potential issues. Additionally, tools such as Jira and Slack were adopted to improve task visibility and coordination.
+
+Lessons Learned:
+A key lesson was the importance of more detailed initial planning and realistic assessment of task complexity. Early and continuous communication within the team and with the client proved critical for project success. Finally, adopting flexible development methods (Agile) enabled faster adjustments and reduced risks during development.
