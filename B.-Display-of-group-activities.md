@@ -276,14 +276,21 @@ na stavku Contributors.
 
 ### 5.1. Key Challenges
 
-Delays in Development:
-During planning and implementation, we encountered delays due to underestimating the complexity of certain features. This led to overlapping development and testing phases, creating additional pressure on the team.
+1. Delays in Development:
+   Challenge: During planning and implementation, we encountered delays due to underestimating the complexity of certain features. This led to overlapping development and testing phases, creating additional pressure on the team.
+   Resolution: We improved the planning phase by breaking down larger tasks into smaller, more manageable sub-tasks. This allowed for a more accurate estimation of time and resources required for each feature, reducing the chances of underestimating complexity.
 
-Technical Issues:
-Problems arose with integrating external APIs, resulting in incompatibility with the existing infrastructure. Additionally, some parts of the code were not optimized, leading to reduced website performance during testing.
+2. Technical Issues:
+   Problems arose with integrating external APIs, resulting in incompatibility with the existing infrastructure. Additionally, some parts of the code were not optimized, leading to reduced website performance during testing.
+   Resolution: The team optimized API requests to reduce unnecessary calls and implemented error handling to manage quota limits gracefully. For geocoding and marker placement, detailed testing was performed. Adjustments to API key restrictions ensured better security and functionality.
 
-Team Communication:
-Insufficient communication between the front-end and back-end teams resulted in mismatches between implemented functionalities and visual elements.
+3. Responsive Design Adjustments
+   Challenge: Ensuring the application was fully responsive across various screen sizes and resolutions proved more complex than anticipated, especially for elements with dynamic content.
+   Resolution: The team used a mobile-first design approach and employed frameworks for responsive grid systems. Custom media queries were added for better control over specific breakpoints.
+
+4. Team Communication
+   Challenge: Insufficient communication between the front-end and back-end teams resulted in mismatches between implemented functionalities and visual elements.
+   Resolution: Scheduled bi-weekly or weekly meetings between the front-end and back-end teams to discuss progress, dependencies, and any potential roadblocks. This helped ensure both teams were aligned on the features being developed and how they would interact.
 
 ### 5.2. Solutions and Lessons Learned
 
