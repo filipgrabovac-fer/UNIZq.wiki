@@ -10,11 +10,13 @@
 | 0.8  | System architecture elaboration                                                         | Filip Grabovac, Matej Stupljanec                              | 3.11.2024.  |
 | 0.9  | Implementation of basic functionalities (login)                                         | Filip Grabovac, Anamarija Sučić, Matija Ptičar, Hrvoje Dudjak | 14.11.2024. |
 | 1.1  | Submitting the first part of a project with initial documentation                       | Entire team                                                   | 15.11.2024. |
-| 1.2  | Retrospective and plan adjustment                                                       |                                                               | 21.12.2024. |
+| 1.2  | Retrospective and plan adjustment                                                       | Entire team                                                   | 21.12.2024. |
 | 1.3  | Defining test cases                                                                     |                                                               | 28.12.2025. |
-| 1.4  | Conducted testing of the implemented application and documented program support testing |                                                               | 04.01.2025. |
-| 1.5  | Deployment                                                                              |                                                               | 11.01.2025. |
-| 1.6  | Submitting the whole finished project                                                   |                                                               | 24.01.2025. |
+| 1.4  | Finished front-end components                                                           | Filip Grabovac, Anamarija Sučić, Matija Ptičar                | 03.01.2025. |
+| 1.5  | Conducted testing of the implemented application and documented program support testing |                                                               | 04.01.2025. |
+| 1.6  | Deployment                                                                              |                                                               | 11.01.2025. |
+| 1.7  | Finished alpha version                                                                  | Entire team                                                   | 13.01.2025. |
+| 1.8  | Submitting the whole finished project                                                   |                                                               | 24.01.2025. |
 
 - ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
