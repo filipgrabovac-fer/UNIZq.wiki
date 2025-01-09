@@ -99,6 +99,8 @@ ANAMARIJA SUČIĆ
 |         |       |             |           | AS: FE create answer component                           |
 |         |       |             |           | AS: FE create add search component with/without add post |
 |         |       |             |           | AS: FE create profile page                               |
+|         |       |             |           | AS: FE create post details page                          |
+|         |       |             |           | AS: FE create modal for adding subjects                  |
 
 FILIP GRABOVAC
 
@@ -133,17 +135,18 @@ HRVOJE DUDJAK
 
 MATEJ STUPLJANEC
 
-| Backlog | To Do | In progress | In review | Done                                                          |
-| ------- | :---- | :---------- | :-------- | :------------------------------------------------------------ |
-|         |       |             |           | MS: BE refactor get user info endpoint                        |
-|         |       |             |           | MS: BE create enpoint for getting faculties and its data      |
-|         |       |             |           | MS: BE create endpoint for adding selected faculty to profile |
-|         |       |             |           | MS: BE create enpoint for all subjects                        |
-|         |       |             |           | MS: BE create get user info                                   |
-|         |       |             |           | MS: BE create enpoint for getting posts                       |
-|         |       |             |           | MS: BE create get faculties with admin permissions ednpoint   |
-|         |       |             |           | MS: BE refactor endpoint for getting post answers             |
-|         |       |             |           | MS: BE create endpoint for post details                       |
+| Backlog | To Do | In progress | In review | Done                                                                         |
+| ------- | :---- | :---------- | :-------- | :--------------------------------------------------------------------------- |
+|         |       |             |           | MS: BE refactor get user info endpoint                                       |
+|         |       |             |           | MS: BE create enpoint for getting faculties and its data                     |
+|         |       |             |           | MS: BE create endpoint for adding selected faculty to profile                |
+|         |       |             |           | MS: BE create enpoint for all subjects                                       |
+|         |       |             |           | MS: BE create get user info                                                  |
+|         |       |             |           | MS: BE create enpoint for getting posts                                      |
+|         |       |             |           | MS: BE create get faculties with admin permissions ednpoint                  |
+|         |       |             |           | MS: BE refactor endpoint for getting post answers                            |
+|         |       |             |           | MS: BE create endpoint for post details                                      |
+|         |       |             |           | MS: BE create endpoint for creating and deleting faculties and faculty years |
 
 NIKOLA KLEPAC
 
@@ -206,6 +209,8 @@ Contributions in activities in hours per group members by activity.
 | Answer component                           | 1 hour          |
 | Add search component with/without add post | 3 hours         |
 | Profile page                               | 6 hours         |
+| Post details page                          | 2 hours         |
+| Modal for adding subjects                  | 1 hour          |
 
 | Task                                 | Filip Grabovac |
 | :----------------------------------- | :------------- |
