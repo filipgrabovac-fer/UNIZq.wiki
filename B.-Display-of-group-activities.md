@@ -101,6 +101,8 @@ ANAMARIJA SUČIĆ
 |         |       |             |           | AS: FE create profile page                               |
 |         |       |             |           | AS: FE create post details page                          |
 |         |       |             |           | AS: FE create modal for adding subjects                  |
+|         |       |             |           | AS: FE make SelectFacultyModal responsive                |
+|         |       |             |           | AS: FE refactoring and eliminating redundant components  |
 
 FILIP GRABOVAC
 
@@ -195,22 +197,25 @@ Contributions in activities in hours per group members by activity.
 | Homepage creation                                |                 |               |               |                |                  |               |
 | Database creation                                |                 |               |               |                |                  |               |
 | Presentation creation                            |                 |               |               |                |                  |               |
+| Pull request review                              |                 | 1 hour        |               |                |                  |               |
 
 ### 3.2. Development log
 
-| Task                                       | Anamarija Sučić |
-| :----------------------------------------- | :-------------- |
-| Post preview component                     | 2 hours         |
-| Faculty subject component                  | 2 hours         |
-| Login and register button                  | 1 hour          |
-| Users page                                 | 3 hours         |
-| User row table component                   | 1 hour          |
-| Sidebar nav                                | 3 hours         |
-| Answer component                           | 1 hour          |
-| Add search component with/without add post | 3 hours         |
-| Profile page                               | 6 hours         |
-| Post details page                          | 2 hours         |
-| Modal for adding subjects                  | 1 hour          |
+| Task                                             | Anamarija Sučić |
+| :----------------------------------------------- | :-------------- |
+| Post preview component                           | 2 hours         |
+| Faculty subject component                        | 2 hours         |
+| Login and register button                        | 1 hour          |
+| Users page                                       | 4 hours         |
+| User row table component                         | 1 hour          |
+| Sidebar nav                                      | 3 hours         |
+| Answer component                                 | 1 hour          |
+| Add search component with/without add post       | 3 hours         |
+| Profile page                                     | 6 hours         |
+| Post details page                                | 2 hours         |
+| Modal for adding subjects                        | 1 hour          |
+| Making SelectFacultyModal responsive             | 1 hour          |
+| Refactoring and eliminating redundant components | 30 minutes      |
 
 | Task                                 | Filip Grabovac |
 | :----------------------------------- | :------------- |
@@ -233,20 +238,23 @@ Contributions in activities in hours per group members by activity.
 | Selected post header    | 1 hour        |
 | Select faculty modal    | 2 hour        |
 
-| Task                                 | Hrvoje Dudjak |
-| :----------------------------------- | :------------ |
-| Database connection                  | 1 hour        |
-| Creation of login and register logic | 2 hours       |
-| Exceptions and exception handlers    | 3 hours       |
-| OAuth2 and JWT                       | 16 hours      |
-|                                      |               |
-|                                      |               |
-|                                      |               |
-|                                      |               |
-|                                      |               |
-|                                      |               |
-|                                      |               |
-|                                      |               |
+| Task                                                               | Hrvoje Dudjak |
+| :----------------------------------------------------------------- | :------------ |
+| Database connection                                                | 1 hour        |
+| Creation of login and register logic                               | 2 hours       |
+| Exceptions and exception handlers                                  | 3 hours       |
+| OAuth2 and JWT                                                     | 16 hours      |
+| Enpoint for getting post responses                                 | 1 hour        |
+| Cloudinary setup                                                   | 5 hours       |
+| Endpoint for deleting posts and answers                            | 1.5 hours     |
+| Implementation of sending images to ads and replies via Cloudinary | 6 hours       |
+| Adding the necessary attributes to the DTO                         | 1 hour        |
+| Adding userId to JWT token                                         | 2 hours       |
+| Adding models and functionality for ad interactions and responses  | 6 hours       |
+| Models and functionality for faculty admin login                   | 2 hours       |
+| Endpoints for kicking users                                        | 1 hour        |
+| Endpoints for email and username updates                           | 2 hours       |
+| Updating endpoints for returning posts                             | 1 hour        |
 
 | Task                               | Matej Stupljanec |
 | :--------------------------------- | :--------------- |
@@ -261,12 +269,6 @@ Contributions in activities in hours per group members by activity.
 
 | Task | Nikola Klepac |
 | :--- | :------------ |
-|      |               |
-|      |               |
-|      |               |
-|      |               |
-|      |               |
-|      |               |
 |      |               |
 |      |               |
 
@@ -291,16 +293,16 @@ na stavku Contributors.
 
 3. Responsive Design Adjustments
    Challenge: Ensuring the application was fully responsive across various screen sizes and resolutions proved more complex than anticipated, especially for elements with dynamic content.
-   Resolution: The team used a mobile-first design approach and employed frameworks for responsive grid systems. Custom media queries were added for better control over specific breakpoints.
+   Resolution: The team used a website-first design approach and employed frameworks for responsive grid systems. Custom media queries were defined for better control over specific breakpoints.
 
 4. Team Communication
-   Challenge: Insufficient communication between the front-end and back-end teams resulted in mismatches between implemented functionalities and visual elements.
+   Challenge: Insufficient communication between the front-end and back-end teams resulted in mismatches between implemented functionalities.
    Resolution: Scheduled bi-weekly or weekly meetings between the front-end and back-end teams to discuss progress, dependencies, and any potential roadblocks. This helped ensure both teams were aligned on the features being developed and how they would interact.
 
 ### 5.2. Solutions and Lessons Learned
 
 Planning and Prioritization:
-A detailed project plan with clearly defined priorities and realistic timelines for each phase was developed. Weekly progress reviews were introduced to identify and quickly resolve obstacles.
+A detailed project plan with clearly defined priorities and realistic timelines for each phase was developed. Weekly progress reviews needed to identify and quickly resolve obstacles.
 
 Technical Optimization:
 To address API integration issues, additional research into compatibility was conducted, and alternative approaches were implemented. Code refactoring and performance optimization ensured the website’s speed and system stability.
@@ -309,4 +311,4 @@ Improving Communication:
 Regular meetings between teams were introduced to preemptively identify and align on potential issues. Additionally, tools such as Jira and Slack were adopted to improve task visibility and coordination.
 
 Lessons Learned:
-A key lesson was the importance of more detailed initial planning and realistic assessment of task complexity. Early and continuous communication within the team and with the client proved critical for project success. Finally, adopting flexible development methods (Agile) enabled faster adjustments and reduced risks during development.
+A key lesson was the importance of more detailed initial planning and realistic assessment of task complexity. Early and continuous communication within the team proved critical for project success. Finally, adopting flexible development methods enabled faster adjustments and reduced risks during development.
