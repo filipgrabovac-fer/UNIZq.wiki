@@ -113,6 +113,8 @@ FILIP GRABOVAC
 |         |       |             |           | FG: create login page                                      |
 |         |       |             |           | FG: FE create modal for adding events on google maps       |
 |         |       |             |           | FG: BE create endpoint for llm prompts                     |
+|         |       |             |           | FG: FE create faculty subjects page and connect it with BE |
+|         |       |             |           | FG: FE create faculty admin applications page              |
 
 MATIJA PTIČAR
 
@@ -127,13 +129,20 @@ MATIJA PTIČAR
 
 HRVOJE DUDJAK
 
-| Backlog | To Do | In progress | In review | Done                                             |
-| ------- | :---- | :---------- | :-------- | :----------------------------------------------- |
-|         |       |             |           | HD: BE create endpoint for registration          |
-|         |       |             |           | HD: BE OAut2 and JWT                             |
-|         |       |             |           | HD: BE create endpoint for creating a new post   |
-|         |       |             |           | HD: BE create get events endpoint                |
-|         |       |             |           | HD: BE create enpoint for getting post responses |
+| Backlog | To Do | In progress | In review | Done                                                                         |
+| ------- | :---- | :---------- | :-------- | :--------------------------------------------------------------------------- |
+|         |       |             |           | HD: BE create endpoint for registration                                      |
+|         |       |             |           | HD: BE OAut2 and JWT                                                         |
+|         |       |             |           | HD: BE create endpoint for creating a new post                               |
+|         |       |             |           | HD: BE create get events endpoint                                            |
+|         |       |             |           | HD: BE create enpoint for getting post responses                             |
+|         |       |             |           | HD: BE edit endpoint for returning posts to see if user upvoted or downvoted |
+|         |       |             |           | HD: BE create modals for post and answer interactions                        |
+|         |       |             |           | HD: BE create kick user ednpoint                                             |
+|         |       |             |           | HD: BE create endpoint for updating username and email                       |
+|         |       |             |           | HD: BE create endpoint for deleting posts and answers                        |
+|         |       |             |           | HD: BE setup cloudinary                                                      |
+|         |       |             |           | HD: BE create endpoint for getting faculty users                             |
 
 MATEJ STUPLJANEC
 
@@ -175,11 +184,11 @@ Contributions in activities in hours per group members by activity.
 | Description of other requirements                |                 |               | 2 hours       |                |                  |               |
 | Design                                           | 4 hours         |               |               | 10 hours       |                  |               |
 | Class diagram                                    |                 |               |               | 3 hours        | 1 hour           |               |
-| Meeting log                                      | 1 hour          |               |               |                |                  |               |
+| Meeting log                                      | 2 hour          |               |               |                |                  |               |
 | Database model, defining entities and attributes | 2 hours         |               |               | 5 hours        |                  |               |
 | Database diagram                                 |                 |               |               |                | 2 hours          |               |
 | Overview of merge requests                       |                 | 1 hour        |               |                |                  |               |
-| Use case diagrams                                |                 | 1 hour        |               |                |                  |               |
+| Use case diagrams                                |                 | 1 hour        |               |                |                  | 5 hours       |
 | Description of individual patterns               |                 |               |               |                |                  |               |
 | README                                           | 2 hours         |               |               |                |                  |               |
 | Patterns diagram                                 |                 |               |               |                |                  |               |
@@ -188,33 +197,34 @@ Contributions in activities in hours per group members by activity.
 | Activity diagram                                 |                 |               |               |                |                  |               |
 | Component diagram                                |                 |               |               |                |                  |               |
 | Technologies and tools used                      |                 |               |               |                |                  |               |
-| Testing of software solution                     |                 |               |               |                |                  |               |
+| Testing of software solution                     | 6 hours         |               |               |                |                  |               |
 | Deployment diagram                               |                 |               |               |                |                  |               |
 | Launch instructions                              |                 |               |               |                |                  |               |
-| Conclusion and future work                       |                 |               |               |                |                  |               |
+| Conclusion and future work                       | 4 hours         |               |               |                |                  |               |
 | Additional items                                 |                 |               |               |                |                  |               |
 | Application development                          |                 |               |               |                |                  |               |
 | Homepage creation                                |                 |               |               |                |                  |               |
 | Database creation                                |                 |               |               |                |                  |               |
-| Presentation creation                            |                 |               |               |                |                  |               |
+| Presentation creation                            |                 |               |               |                |                  | 6 hours       |
 | Pull request review                              |                 | 1 hour        |               |                |                  |               |
 
 ### 3.2. Development log
 
 | Task                                             | Anamarija Sučić |
 | :----------------------------------------------- | :-------------- |
-| Post preview component                           | 2 hours         |
+| Post preview component                           | 3 hours         |
 | Faculty subject component                        | 2 hours         |
 | Login and register button                        | 1 hour          |
-| Users page                                       | 4 hours         |
+| Users page                                       | 5 hours         |
 | User row table component                         | 1 hour          |
+| User table component                             | 2 hours         |
 | Sidebar nav                                      | 3 hours         |
 | Answer component                                 | 1 hour          |
 | Add search component with/without add post       | 3 hours         |
 | Profile page                                     | 6 hours         |
 | Post details page                                | 2 hours         |
 | Modal for adding subjects                        | 1 hour          |
-| Making SelectFacultyModal responsive             | 1 hour          |
+| Making SelectFacultyModal responsive             | 2 hours         |
 | Refactoring and eliminating redundant components | 30 minutes      |
 
 | Task                                 | Filip Grabovac |
@@ -222,7 +232,7 @@ Contributions in activities in hours per group members by activity.
 | Page layouts, header, responsiveness | 3 hours        |
 | Bash script                          | 10 hours       |
 | JWT token                            | 4 hours        |
-|                                      |                |
+| Layout routes                        | 4 hours        |
 |                                      |                |
 |                                      |                |
 |                                      |                |
@@ -233,10 +243,11 @@ Contributions in activities in hours per group members by activity.
 | Custom input button     | 2 hours       |
 | Custom button component | 2 hours       |
 | Register page           | 1 hour        |
-| Search component        | 1 hour        |
+| Search component        | 2 hours       |
 | New post modal          | 1 hour        |
-| Selected post header    | 1 hour        |
-| Select faculty modal    | 2 hour        |
+| Selected post header    | 2 hour        |
+| Select faculty modal    | 3 hours       |
+| Tests                   | 6 hours       |
 
 | Task                                                               | Hrvoje Dudjak |
 | :----------------------------------------------------------------- | :------------ |
@@ -256,21 +267,25 @@ Contributions in activities in hours per group members by activity.
 | Endpoints for email and username updates                           | 2 hours       |
 | Updating endpoints for returning posts                             | 1 hour        |
 
-| Task                               | Matej Stupljanec |
-| :--------------------------------- | :--------------- |
-| Retrieving users by userId         | 2 hours          |
-| Connecting faculties with the user | 3 hours          |
-|                                    |                  |
-|                                    |                  |
-|                                    |                  |
-|                                    |                  |
-|                                    |                  |
-|                                    |                  |
+| Task                                                           | Matej Stupljanec |
+| :------------------------------------------------------------- | :--------------- |
+| Retrieving users by userId                                     | 2 hours          |
+| Connecting faculties with the user                             | 3 hours          |
+| Refactor get user info endpoint                                | 3 hours          |
+| Enpoint for getting faculties and its data                     | 4 hours          |
+| Endpoint for adding selected faculty to profile                | 4 hours          |
+| Enpoint for all subjects                                       | 3 hours          |
+| Get user info                                                  | 3 hours          |
+| Enpoint for getting posts                                      | 7 hours          |
+| Get faculties with admin permissions endpoint                  | 2 hours          |
+| Refactor endpoint for getting post answers                     | 3 hours          |
+| Endpoint for post details                                      | 2 hours          |
+| Endpoint for creating and deleting faculties and faculty years | 5 hours          |
+| Refactor all get faculties enpoint                             | 30 minutes       |
 
-| Task | Nikola Klepac |
-| :--- | :------------ |
-|      |               |
-|      |               |
+| Task                           | Nikola Klepac |
+| :----------------------------- | :------------ |
+| Enpoint for selected faculties | 8 hours       |
 
 ## 4. Change overview diagram
 
