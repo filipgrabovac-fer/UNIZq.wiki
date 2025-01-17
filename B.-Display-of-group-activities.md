@@ -183,7 +183,7 @@ Contributions in activities in hours per group members by activity.
 | Functional requirements                          | 4 hours         |               |               |                |                  |               |
 | Description of other requirements                |                 |               | 2 hours       |                |                  |               |
 | Design                                           | 4 hours         |               |               | 10 hours       |                  |               |
-| Class diagram                                    |                 |               |               | 3 hours        | 1 hour           |               |
+| Class diagram                                    |                 |               |               | 3 hours        | 5 hour           |               |
 | Meeting log                                      | 2 hour          |               |               |                |                  |               |
 | Database model, defining entities and attributes | 2 hours         |               |               | 5 hours        |                  |               |
 | Database diagram                                 |                 |               |               |                | 2 hours          |               |
