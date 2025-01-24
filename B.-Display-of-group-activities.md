@@ -297,10 +297,13 @@ Contributions in activities in hours per group members by activity.
 
 ## 4. Change overview diagram
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![filipgrabovac-fer's Commits](https://github.com/user-attachments/assets/50601f42-9d56-42c0-b3d9-cc4ac0588c02)
+
+![sucicAnamarija's Commits](https://github.com/user-attachments/assets/ea092967-5948-4aa8-bfd5-ee6d2b6b6eda)
+
+![matejstupljanec's Commits](https://github.com/user-attachments/assets/ddff8c2a-309a-416b-a263-efd4331b3247)
+
+![HrvojeDudjak's Commits](https://github.com/user-attachments/assets/5be133e6-6373-41cc-a72f-37c019777630)
 
 ## 5. Key challenges and solutions
 
