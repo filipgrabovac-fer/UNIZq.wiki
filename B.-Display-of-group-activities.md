@@ -195,10 +195,10 @@ Contributions in activities in hours per group members by activity.
 | System architecture                              |                 |               |               |                | 6 hours          |               |
 | State diagram                                    |                 |               |               |                | 2 hours          |               |
 | Activity diagram                                 |                 |               |               |                | 2 hours          |               |
-| Component diagram                                |                 |               |               |                |                  |               |
+| Component diagram                                |                 |               |               |                |                  |  6 hours            |
 | Technologies and tools used                      | 6 hours         |               |               |                |                  |               |
 | Testing of software solution                     | 6 hours         |               |               |                |                  |               |
-| Deployment diagram                               |                 |               |               |                |                  |               |
+| Deployment diagram                               |                 |               |               |                |                  |  5 hours             |
 | Launch instructions                              |                 |               | 3 hours       |                |                  |               |
 | Conclusion and future work                       | 4 hours         |               |               |                |                  |               |
 | Display of group activities                      | 5 hours         |               |               |                |                  |               |
