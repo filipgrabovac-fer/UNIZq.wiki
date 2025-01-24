@@ -193,20 +193,19 @@ Contributions in activities in hours per group members by activity.
 | README                                           | 2 hours         |               |               |                |                  |               |
 | Patterns diagram                                 |                 |               |               |                |                  |               |
 | System architecture                              |                 |               |               |                | 6 hours          |               |
-| State diagram                                    |                 |               |               |                |                  |               |
-| Activity diagram                                 |                 |               |               |                |                  |               |
+| State diagram                                    |                 |               |               |                | 2 hours          |               |
+| Activity diagram                                 |                 |               |               |                | 2 hours          |               |
 | Component diagram                                |                 |               |               |                |                  |               |
-| Technologies and tools used                      |                 |               |               |                |                  |               |
+| Technologies and tools used                      | 6 hours         |               |               |                |                  |               |
 | Testing of software solution                     | 6 hours         |               |               |                |                  |               |
 | Deployment diagram                               |                 |               |               |                |                  |               |
-| Launch instructions                              |                 |               |               |                |                  |               |
+| Launch instructions                              |                 |               | 3 hours       |                |                  |               |
 | Conclusion and future work                       | 4 hours         |               |               |                |                  |               |
-| Additional items                                 |                 |               |               |                |                  |               |
+| Display of group activities                      | 5 hours         |               |               |                |                  |               |
 | Application development                          |                 |               |               |                |                  |               |
-| Homepage creation                                |                 |               |               |                |                  |               |
-| Database creation                                |                 |               |               |                |                  |               |
+| Homepage creation                                | 5 hours         |               |               | 5 hours        |                  |               |
 | Presentation creation                            |                 |               |               |                |                  | 6 hours       |
-| Pull request review                              |                 | 1 hour        |               |                |                  |               |
+| Pull request review                              |                 | 1 hour        |               | 10 hours       |                  |               |
 
 ### 3.2. Development log
 
@@ -219,24 +218,31 @@ Contributions in activities in hours per group members by activity.
 | User row table component                         | 1 hour          |
 | User table component                             | 2 hours         |
 | Sidebar nav                                      | 3 hours         |
-| Answer component                                 | 1 hour          |
+| Answer component                                 | 2 hours         |
 | Add search component with/without add post       | 3 hours         |
 | Profile page                                     | 6 hours         |
 | Post details page                                | 2 hours         |
-| Modal for adding subjects                        | 1 hour          |
+| Modal for adding subjects                        | 2 hours         |
 | Making SelectFacultyModal responsive             | 2 hours         |
-| Refactoring and eliminating redundant components | 30 minutes      |
+| Refactoring and eliminating redundant components | 1 hour          |
 
-| Task                                 | Filip Grabovac |
-| :----------------------------------- | :------------- |
-| Page layouts, header, responsiveness | 3 hours        |
-| Bash script                          | 10 hours       |
-| JWT token                            | 4 hours        |
-| Layout routes                        | 4 hours        |
-|                                      |                |
-|                                      |                |
-|                                      |                |
-|                                      |                |
+| Task                                                              | Filip Grabovac |
+| :---------------------------------------------------------------- | :------------- |
+| Page layouts, header, responsiveness                              | 3 hours        |
+| Bash script                                                       | 10 hours       |
+| JWT token                                                         | 4 hours        |
+| Layout routes                                                     | 4 hours        |
+| Events page, create event modal, integration with Google Maps API | 4 hours        |
+| FE and BE connection                                              | 10 hours       |
+| Home page                                                         | 2 hours        |
+| Post interaction/answer connection                                | 2 hours        |
+| faculty and year creation (FE and part od BE)                     | 2 hours        |
+| Login and registration                                            | 3 hours        |
+| tanstack route setup                                              | 2 hours        |
+| Docker                                                            | 6 hours        |
+| Utils                                                             | 2 hours        |
+| VertexAi setup and integration                                    | 6 hours        |
+| BE tasks                                                          | 6 hours        |
 
 | Task                    | Matija Ptičar |
 | :---------------------- | :------------ |
@@ -266,6 +272,8 @@ Contributions in activities in hours per group members by activity.
 | Endpoints for kicking users                                        | 1 hour        |
 | Endpoints for email and username updates                           | 2 hours       |
 | Updating endpoints for returning posts                             | 1 hour        |
+| Refresh bug fix                                                    | 6 hours       |
+| Testing and endpoint edit                                          | 2 hours       |
 
 | Task                                                           | Matej Stupljanec |
 | :------------------------------------------------------------- | :--------------- |
